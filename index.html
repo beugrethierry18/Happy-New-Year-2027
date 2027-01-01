@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonne Année 2027 — Thierry Beugré</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <!-- Acte 1 : Éditeur -->
+    <section class="editor-card" id="editorCard" aria-label="Éditeur de code">
+      <header class="editor-header">
+        <span class="filename">new-year.js</span>
+      </header>
+
+      <div class="clock-block" id="clockBlock">
+        <div class="clock" id="clock">11:59:50 <span class="ampm">PM</span></div>
+        <div class="date-label">jeu. 31 décembre 2026</div>
+        <div class="autocomplete-pill" id="autocompletePill">just o</div>
+      </div>
+
+      <pre class="code-area" id="codeArea"></pre>
+
+      <footer class="status-bar">
+        <div class="errors-box">
+          <span class="errors-count" id="errorsCount">10</span>
+          <span class="errors-label" id="errorsLabel">errors</span>
+        </div>
+        <div class="dots-grid" id="dotsGrid" aria-hidden="true"></div>
+      </footer>
+    </section>
+
+    <!-- Acte 2 : Écran de verrouillage 2027 -->
+    <section class="greeting-card" id="greetingCard" aria-label="Carte de vœux Lock Screen">
+      <div class="wallpaper-layers" aria-hidden="true">
+        <span class="orb orb-top"></span>
+        <span class="orb orb-mid"></span>
+        <span class="orb orb-bottom"></span>
+      </div>
+
+      <div class="greeting-content">
+        <div class="lock-icon" aria-hidden="true">🔒</div>
+        <div class="meta-top">ven. 1 janvier</div>
+        <div class="meta-sub">00:00 · 0 errors</div>
+
+        <div class="lock-clock" aria-label="00 00">
+          <span>00</span>
+          <span>00</span>
+        </div>
+
+        <h1 class="greeting-title">Happy New Year 2027</h1>
+        <div class="author-name">Thierry Beugré</div>
+        <div class="author-role">Junior Full-Stack Developer</div>
+
+        <div class="lock-actions" aria-hidden="true">
+          <span class="glass-btn square">💬</span>
+          <span class="glass-btn pill">📅 Démarrer</span>
+          <span class="glass-btn square">🎙️</span>
+        </div>
+
+        <div class="toast-bug" id="toastBug" role="button" tabindex="0" title="Cliquer pour voir le message suivant">
+          <span class="bug-icon" id="toastIcon" aria-hidden="true">🐛</span>
+          <div class="toast-text">
+            <strong id="toastTitle">1 new bug found</strong>
+            <span id="toastBody">See you tomorrow</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button class="replay-btn" id="replayBtn" type="button">Rejouer</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
